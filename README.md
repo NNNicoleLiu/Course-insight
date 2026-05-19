@@ -1,4 +1,4 @@
-# CourseMatch
+# CourseInsight
 
 A full-stack platform that connects students with academic projects based on their learned courses and extracted skills — featuring intelligent match scoring, skills gap analysis, team formation, and role-based access for students, academic staff, and administrators.
 
@@ -16,7 +16,7 @@ A full-stack platform that connects students with academic projects based on the
 
 ## Overview
 
-CourseMatch solves a common problem in academic environments — students struggle to find projects that match their skill set, and academic staff struggle to identify the best-qualified applicants. The platform bridges this gap by extracting skills from a student's course history (via manual add or transcript upload), scoring their compatibility with available projects, and surfacing ranked recommendations.
+CourseInsight solves a common problem in academic environments — students struggle to find projects that match their skill set, and academic staff struggle to identify the best-qualified applicants. The platform bridges this gap by extracting skills from a student's course history (via manual add or transcript upload), scoring their compatibility with available projects, and surfacing ranked recommendations.
 
 The platform supports three user roles — student, academic, and admin — each with a distinct set of pages and permissions. Students discover and apply to projects, form teams, and track their application status. Academic users post and manage projects and evaluate applicants. Admins approve academic user applications and manage the platform.
 
